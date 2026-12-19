@@ -1,0 +1,16 @@
+name: hymnex_empires
+description: H Y M N E X EMPIRES - Offline RTL Flutter Empire Simulation
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.4.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  sqflite: ^2.3.3+1
+  path: ^1.9.0
+  path_provider: ^2.1.4
